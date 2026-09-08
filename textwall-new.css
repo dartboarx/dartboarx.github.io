@@ -861,7 +861,7 @@ td {
 #chatmsg {
     width: 100%;
     user-select: none;
-    border-radius: 12.5cqmin 0 0 12.5cqmin;
+    border-radius: 7.895cqmin 0 0 7.895cqmin;
     container-type: size;
     margin: 5px 0 0 0;
 }
