@@ -145,7 +145,7 @@ h3 {
 
 }
 body.menu-open #bubbles {
-  transform: translateX(288px);
+  transform: translateX(300px);
   /* match sidemenu width */
 }
 
