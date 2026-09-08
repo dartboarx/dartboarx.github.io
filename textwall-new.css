@@ -145,7 +145,7 @@ h3 {
 
 }
 body.menu-open #bubbles {
-  transform: translateX(300px);
+  transform: translateX(288px);
   /* match sidemenu width */
 }
 
@@ -210,7 +210,7 @@ body.menu-open #bubbles {
     left: 0;
     padding: 0 10px;
     border-radius: 0 0 5px 0;
-    width: 280px;
+    width: 288px;
     height: 540px;
     max-height: 87.5vh;
     min-height: 40vh;
@@ -769,7 +769,7 @@ td {
     height: 320px;
     transition: all .5s;
     pointer-events: none;
-    transform: translateX(327px);
+    transform: translateX(347px);
     resize: both;
 }
 
