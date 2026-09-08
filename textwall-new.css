@@ -862,6 +862,7 @@ td {
     width: 100%;
     user-select: none;
     border-radius: 25cqmin 0 0 25cqmin;
+    container-type: size;
     margin: 5px 0 0 0;
 }
 
