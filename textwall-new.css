@@ -1610,15 +1610,15 @@ input[type="range"]::-ms-thumb {
 }
 input[type="range"]::-webkit-slider-thumb:hover {
     box-shadow: 0 0 4px #b44ac0;
-    transform: scale(2);
+    transform: scale(1.5);
 }
 input[type="range"]::-moz-range-thumb:hover {
     box-shadow: 0 0 4px #b44ac0;
-    transform: scale(2);
+    transform: scale(1.5);
 }
 input[type="range"]::-ms-thumb:hover {
     box-shadow: 0 0 4px #b44ac0;
-    transform: scale(2);
+    transform: scale(1.5);
 }
 
 /* 5. Internet Explorer Fills */
