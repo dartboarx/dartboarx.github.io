@@ -1948,3 +1948,10 @@ input[type="color"] {
 #vers {
     font-style: italic;
 }
+
+p#_msg a::after {
+    content: attr(href);
+    font-size: 0.5em;
+    opacity: 50%;
+    font-style: italic;    
+}
