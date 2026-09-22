@@ -140,7 +140,7 @@ h3 {
   flex-flow: column nowrap;
   gap: 10px;
   margin-left: 0;
-  transition: margin-left .12s ease, transform .12s ease, background-color .28s ease;
+  transition: all .25s;
   align-items: flex-start;
 
 }
@@ -176,7 +176,6 @@ body.menu-open #bubbles {
 
 .bubble.clickable {
     cursor: pointer;
-    transition: background-color .5s;
     box-shadow: none;
 
 }
@@ -1358,17 +1357,17 @@ td {
 
 .channelbar {
     background: #000;
-    border: 1px solid white;
-    grid-template-columns: 25% 25%;
+    display: grid;
+    border-bottom: 1px solid #fff;
+    grid-template-columns: 50fr 50fr;
+    padding: 4px;
+    gap: 4px
 }
 .channelbar > button {
-    border-radius: 50cqmin;
     color: #fff;
     border: 1px solid #fff;
-    background: #000;
     box-shadow: none;
-    padding-left: 3px;
-    padding-right: 3px;
+    padding: 4px;
 }
 .channel-btn.active {
     color: #b44ac0;
