@@ -11,7 +11,7 @@ body {
 }
 
 div {
-    background-color:rgba(0,0,0,.25);
+    background-color: no;
     backdrop-filter: blur(2px);
     border-radius: 8px;
     color: #fff;
@@ -20,7 +20,7 @@ div {
 div * {
     background-color: rgba(32,32,32,.85);
     backdrop-filter: no;
-    color: #000
+    color: #fff
 }
 
 canvas {
