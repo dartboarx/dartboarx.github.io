@@ -611,7 +611,6 @@ td {
     display: block;
     z-index: 2;
     text-align: center;
-    transition: all .5s;
     background-color: rgba(0,0,0,0.5);
     backdrop-filter: blur(4px);
     border: 1px solid #fff;
@@ -625,8 +624,13 @@ td {
     user-select: none;
     max-height: 400px;
     overflow-y: hidden;
+    
+    /* Completely hidden when closed */
     opacity: 0;
     transform: scale(0.875);
+    visibility: hidden;
+    pointer-events: none;
+    transition: all .5s, visibility 0s linear .5s;
 }
 
 #teleport.open {
@@ -634,6 +638,11 @@ td {
     transform: scale(1);
     max-height: 100vh;
     opacity: 1;
+    
+    /* Immediately interactive when opened */
+    visibility: visible;
+    pointer-events: auto;
+    transition: all .5s, visibility 0s linear 0s;
 }
 
 
