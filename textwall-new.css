@@ -56,6 +56,10 @@ h3 {
     user-select: none
 }
 
+.buttoncontainer, .k, .1234,  {
+
+}
+
 #nametag {
     width: 100px;
     margin-right: 5px
@@ -77,25 +81,25 @@ h3 {
     width: 100vw;
     height: 125vh;
     display: flex;
-    inset: -0;
+    inset: 0;
     align-items: center;
     justify-content: center;
     z-index: 88;
     background-color: rgba(0,0,0,0.5);
     backdrop-filter: blur(4px);
     color: #fff;
-    font-size: min(87.5vw,87.5vh);
+    font-size: clamp(4rem,8rem,50cqmin);
     text-box-trim: trim-both;
     text-box-edge: x-height alphabetic;
     transform: translateY(0);
-    transition: all 1000ms cubic-bezier(0.5, -0.5, 0.5, 1.0);
+    transition:  1000ms cubic-bezier(0.5, -0.5, 0.5, 1.0);
     animation: slideUp 1000ms cubic-bezier(0.5, -0.5, 0.5, 1.0) 1s forwards;
 }
 
 #info {
     background-color: rgba(0,0,0,0.5);
     backdrop-filter: blur(4px);
-    border: 1px solid #fff;
+    /* border: 1px solid #fff; */
     color: #fff;
     box-shadow: 0 0 4px #fff;
     bottom: 0px;
@@ -167,7 +171,7 @@ body.menu-open #bubbles {
     pointer-events: all;
     background-color: rgba(0,0,0,0.5);
     backdrop-filter: blur(4px);
-    border: 1px solid #fff;
+    /*border: 1px solid #fff; */
     color: #fff;
     box-shadow: 0 0 4px #fff;
     border-radius: 25cqmin 50cqmin 50cqmin 25cqmin;
@@ -206,7 +210,7 @@ body.menu-open #bubbles {
 #sidemenu {
     background-color: rgba(0,0,0,0.5);
     backdrop-filter: blur(4px);
-    border: 1px solid #fff;
+    /*border: 1px solid #fff; */
     color: #fff;
     box-shadow: 0 0 4px #fff;
     position: fixed;
@@ -350,7 +354,7 @@ body.menu-open #bubbles {
     padding: 5px;
     margin: 3px;
     background-color: #000;
-    border: 1px solid #fff;
+    /*border: 1px solid #fff;*/
     color: #fff;
     border-radius: 5px;
     font-size: 12px;
@@ -430,7 +434,7 @@ input {
 #colourcontainer {
     background-color: rgba(0,0,0,0.5);
     backdrop-filter: blur(4px);
-    border: 1px solid #fff;
+    /*border: 1px solid #fff;*/
     color: #fff;
     box-shadow: 0 0 4px #fff;
     display: flex;
