@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    touch-action: none;
+    position: static;
+}
+
+* {
+    font-family: SF Mono, Consolas, monospace, courier new, Courier, special;
+    -webkit-tap-highlight-color: transparent;
+}
+
+canvas {
+    touch-action: none;
+    cursor: text;
+    position: absolute;
+    z-index: -1
+}
+
+/* MAIN CONTAINERS - Black Glass */
+div {
+    background-color: rgba(0,0,0,0.25);
+    backdrop-filter: blur(2px);
+}
+
+#chat.open {
+    transform: translateX(0px);
+    transition: transform 500ms cubic-bezier(0.5, -1.0, 0.5, 1.0);
+}
