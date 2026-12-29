@@ -18,7 +18,7 @@ div {
 }
 
 div * {
-    background-color: none;
+    background: none;
     backdrop-filter: none;
     color: #fff
 }
